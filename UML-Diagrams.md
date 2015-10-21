@@ -1,4 +1,6 @@
-Diagrams :
+Diagrams :+1: 
 
-![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/diagrams/Folie1.png)
 
+Iceberg-Charts/src/main/resources/diagrams/Folie1.PNG
+
+![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/diagrams/Folie1.PNG)
