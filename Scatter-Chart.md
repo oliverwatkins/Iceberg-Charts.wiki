@@ -1,0 +1,1 @@
+Scatter charts can be created
