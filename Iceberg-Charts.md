@@ -4,19 +4,19 @@ Here is the most basic way of creating a chart with Iceberg Charts. Although mor
 
 
 `
-		ArrayList<DataPoint> values = new ArrayList<DataPoint>();
-		values.add(new DataPoint(5, 96));
-		values.add(new DataPoint(58, 43));
-		values.add(new DataPoint(101, 90));
-		values.add(new DataPoint(135, 67));
-		values.add(new DataPoint(150, 70));
+`		ArrayList<DataPoint> values = new ArrayList<DataPoint>();`
+		`values.add(new DataPoint(5, 96));`
+		`values.add(new DataPoint(58, 43));`
+		`values.add(new DataPoint(101, 90));`
+		`values.add(new DataPoint(135, 67));`
+		`values.add(new DataPoint(150, 70));`
 		
-		XYChart lineChart = new XYChart(values, "My Easy Example");
+		`XYChart lineChart = new XYChart(values, "My Easy Example");`
 		
-		JFrame frame = new JFrame();
-		frame.add(lineChart);
-		frame.setSize(700, 500);
-		frame.setVisible(true);
+		`JFrame frame = new JFrame();`
+		`frame.add(lineChart);`
+		`frame.setSize(700, 500);`
+		`frame.setVisible(true);`
 
 `
 
