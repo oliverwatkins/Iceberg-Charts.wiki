@@ -17,6 +17,17 @@ Here is the most basic way of creating a chart with Iceberg Charts. Although mor
 > 		frame.setSize(700, 500);
 > 		frame.setVisible(true);
 
+The chart you will see will look like this :
+
+
+
+
+
+
+
+
+
+
 
 
 
