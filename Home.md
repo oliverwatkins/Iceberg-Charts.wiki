@@ -23,6 +23,9 @@ The chart you will see will look like this :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/intro.png)
 
+![](https://github.com/oliverwatkins/Iceberg-Charts/tree/master/src/main/resources/screenshots/intro.PNG)
+
+
 
 
 
