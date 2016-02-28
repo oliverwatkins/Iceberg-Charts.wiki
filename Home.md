@@ -19,7 +19,9 @@ Here is the most basic way of creating a chart with Iceberg Charts. Although mor
 
 The chart you will see will look like this :
 
+![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/chart-image-0.png)
 
+![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/intro.png)
 
 
 
