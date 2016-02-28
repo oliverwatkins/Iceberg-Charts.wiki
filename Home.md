@@ -19,8 +19,9 @@ Here is the most basic way of creating a chart with Iceberg Charts. Although mor
 
 The chart you will see will look like this :
 
-
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/intro.PNG)
+
+IcebergCharts automatically fits the data onto a chart with an x-axis and y-axis that have a scale which represents the data in a way which is easy on the eye.
 
 
 
