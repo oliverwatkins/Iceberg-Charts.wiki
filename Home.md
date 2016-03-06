@@ -25,7 +25,9 @@ Iceberg Charts automatically fits the data onto a chart with an x-axis and y-axi
 
 #Many Series..
 
-Let's have a look at more than one data series. In an XY Chart data series differ from each other usually by color or line style.
+Let's have a look at more than one data series.  Let's create a number of array lists of data points, and use a different constructor.
+
+
 
 
 > 		ArrayList<DataPoint> values = new ArrayList<DataPoint>();
@@ -67,6 +69,7 @@ If you run this code then you should see something like this :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/intro2.PNG)
 
+In an XY Chart data series differ from each other usually by color and/or line style. Iceberg Charts chooses a style for you. Of course everything in Iceberg charts is configurable, including the data series styles, but one of Iceberg Charts principles is 'ease of use' and a number of simple constructors are exposed where Iceberg Charts does most of the work for you.
 
 
 
