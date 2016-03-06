@@ -65,8 +65,7 @@ Let's have a look at more than one data series. In an XY Chart data series diffe
 
 If you run this code then you should see something like this : 
 
-
-
+![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/intro2.PNG)
 
 
 
