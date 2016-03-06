@@ -25,7 +25,7 @@ Iceberg Charts automatically fits the data onto a chart with an x-axis and y-axi
 
 #Many Series..
 
-Let's have a look at more than one data series.  Let's create a number of array lists of data points, and use a different constructor.
+Let's have a look at more than one data series.  Let's create a number data lists and use a different constructor.
 
 
 
