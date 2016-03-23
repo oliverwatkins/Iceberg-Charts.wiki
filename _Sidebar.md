@@ -2,7 +2,7 @@
 * [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
 * - [Multi Level Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/MultiLevelPieCharts)
 
-* [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/GridLineFill)
+* [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
 * - [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
