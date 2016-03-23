@@ -54,6 +54,116 @@ Iceberg Charts allows you to define your own chart grid lines.
 
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid2_graphpaper.PNG)
+
+
+
+
+
+
+
+
+
+> 		XYDataSeries series = new XYDataSeries(null, 
+> 				new Line(Color.BLUE, false, 3), 
+> 				"Blue Series");
+> 		series.dataPoints = getSeries1();
+> 		
+> 		XYDataSeries series2 = new XYDataSeries(null, 
+> 				new Line(Color.RED, false, 3), 
+> 				"Red Series");
+> 		series2.dataPoints = getSeries2();
+> 		
+> 		ArrayList<XYDataSeries> xySeriesList = new ArrayList<XYDataSeries>();
+
+> 		xySeriesList.add(series);
+> 		xySeriesList.add(series2);
+
+> 		IntervalStyling stylingX = new IntervalStyling(2, 
+> 				new GridLine(Color.GRAY, false, 0),
+> 				new GridFill(
+> 						new Color(179, 209, 255), 
+> 						new Color(172, 109, 215), false));
+> 		
+> 		IntervalStyling stylingY = new IntervalStyling(8,
+> 				new GridLine(Color.GRAY, false, 1), 
+> 				null);
+> 		
+> 		XYChart lineChart = new XYChart(xySeriesList, "Alternate Grid Fill", null, 
+> 				stylingX, 
+> 				null, 
+> 				null, 
+> 				stylingY, 
+> 				null, "X Axis", "Y Axis");
+
+
+
+
+
+
+
+
+
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid3_xfill.PNG)
+
+
+
+> 		XYDataSeries series = new XYDataSeries(null, new Line(Color.BLUE, false, 3), "Blue");
+> 		series.dataPoints = getSeries1();
+> 		
+> 		ArrayList<XYDataSeries> xySeriesList = new ArrayList<XYDataSeries>();
+
+> 		xySeriesList.add(series);
+> 		
+> 		IntervalStyling xStyling = new IntervalStyling(1, new GridLine(Color.GRAY, false, 1),
+> 				null);
+> 		
+> 		IntervalStyling yStyling = new IntervalStyling(1, new GridLine(Color.GRAY, false, 0),
+> 				new GridFill(
+> 						new Color(179, 209, 255), 
+> 						new Color(172, 109, 215), false));
+
+> 		XYChart chart = new XYChart(xySeriesList, "Alternate Grid Fill Y", 
+> 				null, 
+> 				xStyling, //second level interval
+> 				null, 
+> 				null, 
+> 				yStyling, //second level interval
+> 				null, "X axis", "Y Axis");
+
+
+
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid4_yfill.PNG)
+
+
+
+> 		ArrayList<DataPoint> values = new ArrayList<DataPoint>();
+> 		values.add(new DataPoint(5, 5));
+> 		values.add(new DataPoint(7, 8));
+> 		values.add(new DataPoint(8, 14));
+
+> 		NumericalInterval yInterval1 = new NumericalInterval(2, 10.0, new GridLine(Color.GRAY, false, 1));
+> 		NumericalInterval yInterval2 = new NumericalInterval(1, 1.0, null);
+> 		NumericalInterval yInterval3 = new NumericalInterval(0, 1.0, null);
+
+> 		NumericalInterval xInterval1 = new NumericalInterval(0, 10.0, new GridLine(Color.BLACK, false, 0));
+> 		
+> 		xInterval1.styling.graphFill = new GridFill(Color.LIGHT_GRAY, Color.WHITE, true);
+> 		
+> 		NumericalInterval xInterval2 = new NumericalInterval(0, 2.0, new GridLine(Color.LIGHT_GRAY, false, 1));
+> 		
+> 		YAxis yAxis = new YAxis(new LinearNumericalAxisScalingY(0.0, 35.0, yInterval1, yInterval2, yInterval3), "Y Axis");
+> 		XAxis xAxis = new XAxis(new LinearNumericalAxisScalingX(15.0, 68.0, xInterval1, xInterval2, null), "X Axis");
+
+
+> 		XYChart lineChart = new XYChart(values, "Gradiant", yAxis, xAxis);
+
+
+
+
+
+
+
+
+
+
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid5_gradiant.PNG)
