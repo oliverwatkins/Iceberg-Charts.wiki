@@ -1,15 +1,15 @@
-Iceberg Charts allows you to define your own chart grid lines and grid fills. Grid lines and grid fills are properties of intervals because they represent a linear graphic that extends from the interval points on the axis.
+Iceberg Charts allows you to define your own chart grid lines and grid fills. Grid lines and grid fills are properties of intervals because they represent a linear graphic that extends from the interval points on the axis. Grid lines and grid fills exist in an object called an IntervalStyling.
 
 ## Default Stylings
 
-If you do not provide any interval styling, iceberg charts provides default grid stylings. As of writing the default stylings are 
+If you do not provide any interval styling, iceberg charts provides default grid stylings. As of writing the default stylings are  :
 
 * First level interval : gray lines of one pixel thickness 
 * Second level interval : dashed gray lines of one pixel thickness 
  
 These default values can be overriden by using a number constructors on the XYChart.
 
-
+The example below uses the XYChart that accepts 6 IntervalStyling objects. The first three are the stylings for the three x intervals, and the second three are the stylings for the y intervals.
 
 > 		ArrayList<XYDataSeries> xySeriesList = new ArrayList<XYDataSeries>();
 
@@ -39,6 +39,8 @@ These default values can be overriden by using a number constructors on the XYCh
 > 				new IntervalStyling(1, new GridLine(Color.LIGHT_GRAY, false, 1), null),	//second Y interval styling
 > 				null, 																	//third Y interval styling
 > 				series);
+
+As you can see, interval stylings have been provided to the first two intervals of both X and Y, creating a chart that looks like below.
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid1.PNG)
 
