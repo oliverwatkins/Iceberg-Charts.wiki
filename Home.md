@@ -73,7 +73,7 @@ In an XY Chart data series differ from each other usually by color and/or line s
 
 
 [Next..](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
-https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills
+
 
 
 
