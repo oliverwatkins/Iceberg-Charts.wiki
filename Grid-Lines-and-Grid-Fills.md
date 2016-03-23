@@ -1,5 +1,13 @@
-Iceberg Charts allows you to define your own chart grid lines.
+Iceberg Charts allows you to define your own chart grid lines and grid fills. Grid lines and grid fills are properties of intervals because they represent a linear graphic that extends from the interval points on the axis.
 
+## Default Stylings
+
+If you do not provide any interval styling, iceberg charts provides default grid stylings. As of writing the default stylings are 
+
+* First level interval : gray lines of one pixel thickness 
+* Second level interval : dashed gray lines of one pixel thickness 
+ 
+These default values can be overriden by using a number constructors on the XYChart.
 
 
 
