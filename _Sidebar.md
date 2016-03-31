@@ -1,8 +1,5 @@
-* [**Screenshots**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Screenshots)
-* [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
-* - [Multi Level Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/MultiLevelPieCharts)
 
-* [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
+* [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/gettingStarted)
 
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
 * - [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
@@ -10,6 +7,15 @@
 * - [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
 * - [Bubble Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
 * - [BoxplotChart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
+
+* [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
+
+* [**Screenshots**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Screenshots)
+
+* [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
+* - [Standard Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/StandardPieCharts)
+* - [Multi Level Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/MultiLevelPieCharts)
+* - [Indicator Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/IndicatorPieCharts)
 
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
 
