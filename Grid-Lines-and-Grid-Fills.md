@@ -76,12 +76,15 @@ Produces the following graph :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid2_graphpaper.PNG)
 
+GridFills can be passed into the IntervalStyling constructor :
 
+> 		IntervalStyling stylingX = new IntervalStyling(2, 
+> 				new GridLine(Color.GRAY, false, 0),
+> 				new GridFill(
+> 						new Color(179, 209, 255), 
+> 						new Color(172, 109, 215), false));
 
-The following code produces alternating color along the X-Axis
-
-
-
+The following code produces alternating color along the X-Axis. Note that styling is defined as the second styling for X in the constructor (the fourth paramater). If the alternating color styling were the first interval, then it wouldn't look so good; ie. the first color would fill to zero, the next would fill to 100, and then there would be a remainder fill.
 
 
 > 		XYDataSeries series = new XYDataSeries(null, 
@@ -116,16 +119,13 @@ The following code produces alternating color along the X-Axis
 > 				stylingY, 
 > 				null, "X Axis", "Y Axis");
 
-
-
-
-
-
-
-
+The graph should look like the following below. Note how the first interval on X defines the grid lines and interval labels, and it is only the second interval that defines the alternating colors.
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid3_xfill.PNG)
 
+Naturally it is also possible to create the alternating colors on the Y-Axis as well.
+
+The following code..
 
 
 > 		XYDataSeries series = new XYDataSeries(null, new Line(Color.BLUE, false, 3), "Blue");
@@ -151,11 +151,20 @@ The following code produces alternating color along the X-Axis
 > 				yStyling, //second level interval
 > 				null, "X axis", "Y Axis");
 
-
+Should produce something that looks like this :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid4_yfill.PNG)
 
 
+Another feature in Iceberg Charts is the ability to create something called a "Gradient Fill".
+
+By switching the third parameter in the GridFill constructor to "true" :
+
+> new GridFill(Color.LIGHT_GRAY, Color.WHITE, true);
+
+Instead of _alternating between_ colors, a color gradient fill is created and applied to all intervals.
+
+The following code :
 
 > 		ArrayList<DataPoint> values = new ArrayList<DataPoint>();
 > 		values.add(new DataPoint(5, 5));
@@ -178,13 +187,6 @@ The following code produces alternating color along the X-Axis
 
 > 		XYChart lineChart = new XYChart(values, "Gradiant", yAxis, xAxis);
 
-
-
-
-
-
-
-
-
+Should create something that looks like this :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid5_gradiant.PNG)
