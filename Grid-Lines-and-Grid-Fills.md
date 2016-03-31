@@ -4,8 +4,8 @@ Iceberg Charts allows you to define your own chart grid lines and grid fills. Gr
 
 If you do not provide any interval styling, iceberg charts provides default grid stylings. As of writing the default stylings are  :
 
-* First level interval : gray lines of one pixel thickness 
-* Second level interval : dashed gray lines of one pixel thickness 
+* **First level interval** : gray lines of one pixel thickness 
+* **Second level interval** : dashed gray lines of one pixel thickness 
 
 ## Custom Stylings 
 
