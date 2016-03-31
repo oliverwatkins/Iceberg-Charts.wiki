@@ -6,7 +6,7 @@
 * - [Scatter Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/scatterchart)
 * - [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
 * - [Bubble Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
-* - [BoxplotChart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
+* - [Boxplot Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
 
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 
