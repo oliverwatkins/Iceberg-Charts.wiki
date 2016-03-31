@@ -76,6 +76,8 @@ Produces the following graph :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid2_graphpaper.PNG)
 
+## Grid Fills
+
 GridFills can be passed into the IntervalStyling constructor :
 
 > 		IntervalStyling stylingX = new IntervalStyling(2, 
