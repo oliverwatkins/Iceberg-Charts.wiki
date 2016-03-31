@@ -78,7 +78,7 @@ Produces the following graph :
 
 
 
-
+The following code produces alternating color along the X-Axis
 
 
 
