@@ -54,6 +54,8 @@ As you can see, interval stylings have been provided to the first two intervals 
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/grid1.PNG)
 
+Because Iceberg Charts allows up to three intervals, it is also possible to create a grid pattern that is just like the graph paper you used to use in school.
+
 > 		NumericalInterval yInterval1 = new NumericalInterval(0, 10.0, new GridLine(Color.BLACK, false, 1));
 > 		NumericalInterval yInterval2 = new NumericalInterval(0, 5.0, new GridLine(Color.GRAY, false, 1));
 > 		NumericalInterval yInterval3 = new NumericalInterval(0, 1.0, new GridLine(Color.LIGHT_GRAY, false, 1));
