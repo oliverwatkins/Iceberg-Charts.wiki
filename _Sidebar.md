@@ -7,7 +7,6 @@
 * [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
 * [Bubble Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
 * [Boxplot Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
-
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 
 * [**Screenshots**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Screenshots)
