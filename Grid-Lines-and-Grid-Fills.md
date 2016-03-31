@@ -11,12 +11,10 @@ If you do not provide any interval styling, iceberg charts provides default grid
 
 These default values can be overriden by using a number constructors on the XYChart. A IntervalStyling object contains rendering objects for an interval including Tick length, GridLine, and GridFill
 
-Tick length
-* The length in pixels of the 'ticks' displayed on the axis 
-GridLine
-* The grid line, which can be created with a color, a thickness and whether it is dashed or not.
-GridFill
-* The grid fill, fills up the space between the intervals in alternating colors. The grid fill can also provide a gradiant coloring.
+
+* **Tick length:** The length in pixels of the 'ticks' displayed on the axis 
+* **GridLine:** The grid line, which can be created with a color, a thickness and whether it is dashed or not.
+* **GridFill:** The grid fill, fills up the space between the intervals in alternating colors. The grid fill can also provide a gradiant coloring.
 
 
 The example below uses the XYChart that accepts 6 IntervalStyling objects. The first three are the stylings for the three x intervals, and the second three are the stylings for the y intervals.
