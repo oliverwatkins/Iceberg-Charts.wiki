@@ -9,8 +9,6 @@
 * [Boxplot Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 
-* [**Screenshots**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Screenshots)
-
 * [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
 * - [Standard Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/StandardPieCharts)
 * - [Multi Level Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/MultiLevelPieCharts)
