@@ -1,5 +1,20 @@
-TODO bar charts
+Bar charts in IcebergCharts are fairly easy to create.
 
+A typical bar chart has a cateogry or enumerable x-axis, as opposed being continuous as in a normal XY Chart.
+
+To create a bar chart you simply need to create a number of **DataPointBar **objects and add them to a **XYBarDataSeries **object.
+
+> 		XYBarDataSeries barSeries = new XYBarDataSeries();
+> 		barSeries.add(new DataPointBar("Apple", 98, Color.ORANGE));
+> 		barSeries.add(new DataPointBar("Banana", 44, Color.GRAY));
+> 		barSeries.add(new DataPointBar("Barley", 40, Color.DARK_GRAY));
+> 		barSeries.add(new DataPointBar("Rice", 3, Color.BLUE));
+> 		barSeries.add(new DataPointBar("Wheat", 50, Color.RED));
+> 		barSeries.add(new DataPointBar("Oranges", 30, Color.BLACK));
+> 		barSeries.add(new DataPointBar("Corn", 54, Color.CYAN));
+> 		
+> 		XYChart barChart = new XYChart(barSeries, "Simple Bar Chart", "Commodity", "Price (USD)");
+		
 
 
 ![Simple Example](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar1.png)
@@ -18,4 +33,3 @@ TODO bar charts
 
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar5.png)
-
