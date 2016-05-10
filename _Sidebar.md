@@ -2,6 +2,8 @@
 * [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
 
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
+* [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
+
 * [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
 * [Scatter Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/scatterchart)
 * [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
@@ -14,7 +16,7 @@
 * - [Multi Level Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/MultiLevelPieCharts)
 * - [Indicator Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/IndicatorPieCharts)
 
-* [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
+
 
 * [**Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Axis)
 * - [Numerical Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/NumericalAxis)
