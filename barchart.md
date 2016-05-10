@@ -2,7 +2,7 @@ Bar charts in IcebergCharts are fairly easy to create.
 
 A typical bar chart has a cateogry or enumerable x-axis, as opposed being continuous as in a normal XY Chart.
 
-To create a bar chart you simply need to create a number of **DataPointBar **objects and add them to a **XYBarDataSeries **object.
+To create a bar chart you simply need to create a number of **DataPointBar** objects and add them to a **XYBarDataSeries** object.
 
 > 		XYBarDataSeries barSeries = new XYBarDataSeries();
 > 		barSeries.add(new DataPointBar("Apple", 98, Color.ORANGE));
