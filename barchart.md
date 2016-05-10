@@ -19,7 +19,7 @@ To create a bar chart you simply need to create a number of **DataPointBar** obj
 
 ![Simple Example](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar1.png)
 
-All bars in bar chart terminate at zero, so having negatives will mean that the bar goes in the other direction :+1: 
+All bars in bar chart terminate at zero, so having negatives will mean that the bar goes in the other direction : 
 
 
 > 		XYBarDataSeries barSeries = new XYBarDataSeries();
@@ -35,7 +35,7 @@ All bars in bar chart terminate at zero, so having negatives will mean that the 
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar2.png)
 
-The way IcebergCharts works is that it fits the data based on a certain padding value. In the first example, maybe it is desired to fix the y axis from zero to 100. It is possible to do this by setting the these values to the axis object :+1: 
+The way IcebergCharts works is that it fits the data based on a certain padding value. In the first example, maybe it is desired to fix the y axis from zero to 100. It is possible to do this by setting the these values to the axis object : 
 
 
 > 		XYBarDataSeries barSeries = new XYBarDataSeries();
@@ -55,6 +55,27 @@ The way IcebergCharts works is that it fits the data based on a certain padding 
 
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar3.png)
+
+It is possible to add a gradient effect on the bars, which basically means that colors are set on the bars based on the value of the bar between two predefined colors. This can be configured on the BarDisplayOptions object which is then applied to the bar series data like so :
+
+
+> 		XYBarDataSeries barSeries = new XYBarDataSeries();
+> 		barSeries.add(new DataPointBar("a", 11));
+> 		barSeries.add(new DataPointBar("b", 14));
+> 		barSeries.add(new DataPointBar("c", 7));
+> 		barSeries.add(new DataPointBar("d", 30));
+> 		barSeries.add(new DataPointBar("x", 14));
+> 		barSeries.add(new DataPointBar("y", 11));
+> 		barSeries.add(new DataPointBar("z", 41));
+
+> 		BarDisplayOptions barDisplayOptions = new BarDisplayOptions();
+> 		
+> 		barDisplayOptions.setGradiantRule(new GradiantRule(0, 100, Color.BLUE, Color.RED));
+> 		
+> 		barSeries.setUpBarDisplayOptions(barDisplayOptions);
+> 		
+> 		XYChart barChart = new XYChart(barSeries, "Simple Bar Chart (Gradient Color)", "Commodity", "Price Change % (USD)");
+
 
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar4.png)
