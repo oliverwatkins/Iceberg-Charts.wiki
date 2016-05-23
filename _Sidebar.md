@@ -4,7 +4,7 @@
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
 
-* [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/stackedCharts)
+* [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Stacked-Charts)
 
 
 * [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
