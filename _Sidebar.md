@@ -4,12 +4,16 @@
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
 
+* [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/stackedCharts)
+
+
 * [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
 * [Scatter Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/scatterchart)
 * [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
 * [Bubble Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
 * [Boxplot Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
+
 
 * [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
 * - [Standard Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/StandardPieCharts)
