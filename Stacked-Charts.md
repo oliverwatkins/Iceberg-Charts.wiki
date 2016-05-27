@@ -5,20 +5,33 @@ It is possible to vertically stack charts if they share the same X-Axis.
 
 
 
-		//xAxis needs to be shared
+		//x-Axis needs to be shared
 		XAxis xAxis = new XAxis(new LinearNumericalAxisScalingX(), "X");
 		xAxis.axisScaling.setMinValue(0);
-		xAxis.axisScaling.setMaxValue(400);
+		xAxis.axisScaling.setMaxValue(100);
+		
+		
+		XYChart topChart = (XYChart)new TestDataBar_5_PosNegColor().getChart();
+		topChart.xAxis = xAxis;
+		
+		XYChart bottomChart = (XYChart)new TestDataXY_SineCurve().getChart();
+		bottomChart.xAxis = xAxis;
+		
+		XYChart middleChart = (XYChart)new TestDataXY_Scatter().getChart();
+		middleChart.xAxis = xAxis;
 		
 		ArrayList<XYChart> charts = new ArrayList<XYChart>();
-		charts.add(getCandleChart(xAxis));
-		charts.add(getBarChart(xAxis));
-		
+		charts.add(topChart);
+		charts.add(middleChart);
+		charts.add(bottomChart);
+
+		//height percentages
 		ArrayList<Integer> percentages = new ArrayList<Integer>();
-		percentages.add(70);
+		percentages.add(40);
+		percentages.add(30);
 		percentages.add(30);
 		
-		StackedXYChart stackedXYChart = new StackedXYChart("Candlestick Chart", charts, percentages);
+		StackedXYChart stackedXYChart = new StackedXYChart("Three random charts with same X Axis", charts, percentages);
 		
 
 
