@@ -2,7 +2,8 @@
 
 It is possible to vertically stack charts if they share the same X-Axis.
 
->  	public Chart getChart() {
+
+> 	public Chart getChart() {
 
 > 		//xAxis needs to be shared
 > 		XAxis xAxis = new XAxis(new LinearNumericalAxisScalingX(), "X");
@@ -50,6 +51,7 @@ It is possible to vertically stack charts if they share the same X-Axis.
 > 		return xy;
 
 > 	}
+
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestStackedChart3.PNG)
 
