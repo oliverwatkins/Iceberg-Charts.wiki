@@ -2,6 +2,7 @@
 
 It is possible to vertically stack charts if they share the same X-Axis.
 
+The following example creates three seperate charts, and creates an x-axis which is then shared across all three charts. Additionally three percentage values are passed in as an array to give the various percentage heights of the three charts :
 
 
 
