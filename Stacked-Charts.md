@@ -37,6 +37,6 @@ It is possible to vertically stack charts if they share the same X-Axis.
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestStackedChart3.PNG)
 
-
+The application of stacked charts is particularly common in the finance world. For example candle stick charts combined with a bar chart :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestStackedChart2.PNG)
