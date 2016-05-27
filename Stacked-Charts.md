@@ -4,7 +4,6 @@ It is possible to vertically stack charts if they share the same X-Axis.
 
 
 > 	public Chart getChart() {
-
 > 		//xAxis needs to be shared
 > 		XAxis xAxis = new XAxis(new LinearNumericalAxisScalingX(), "X");
 > 		xAxis.axisScaling.setMinValue(0);
@@ -32,7 +31,6 @@ It is possible to vertically stack charts if they share the same X-Axis.
 > 		XYChart xy = (XYChart)new TestDataBar_5_PosNegColor().getChart();
 > 		xy.xAxis = xAxis;
 > 		return xy;
-
 > 	}
 > 	
 > 	public XYChart getBarChart(XAxis xAxis) {
@@ -41,7 +39,6 @@ It is possible to vertically stack charts if they share the same X-Axis.
 > 		XYChart xy = (XYChart)new TestDataXY_SineCurve().getChart();
 > 		xy.xAxis = xAxis;
 > 		return xy;
-
 > 	}
 > 	
 > 	public XYChart getScatterChart(XAxis xAxis) {
@@ -49,7 +46,6 @@ It is possible to vertically stack charts if they share the same X-Axis.
 > 		XYChart xy = (XYChart)new TestDataXY_Scatter().getChart();
 > 		xy.xAxis = xAxis;
 > 		return xy;
-
 > 	}
 
 
