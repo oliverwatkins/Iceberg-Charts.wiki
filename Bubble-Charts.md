@@ -19,7 +19,6 @@ Bubble Charts are a type of XY-Chart with an added dimension, namely the datapoi
 
 SNIP!!!
 
-
         values.add(new DataPointWithMagnitude("Washington", 33.10, 1.4, 6724540));
         values.add(new DataPointWithMagnitude("West Virginia", 55.40, 1.5, 1852994));
         values.add(new DataPointWithMagnitude("Wisconsin", 44.40, 1.7, 5686986));
