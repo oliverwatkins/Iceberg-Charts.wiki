@@ -1,0 +1,1 @@
+Bubble Charts are a type of XY-Chart with an added dimension, namely the datapoints size or radius.
