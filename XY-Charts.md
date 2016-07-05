@@ -32,9 +32,6 @@ Here is an example of a scatter chart. A scatter chart is just a standard XY-cha
 > 		chart.yAxis.turnOffGridLines();
 > 		chart.xAxis.turnOffGridLines();
 > 		
-
-> 		chart.rightOffset = 200;
-
 > 		chart.setTitleFont(new Font("Ariel", Font.PLAIN, 24));
 > 		chart.setTitle("Sea Lion Height versus Weight");
 
