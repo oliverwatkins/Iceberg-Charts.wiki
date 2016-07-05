@@ -1,6 +1,6 @@
 * [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
 
-* [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
+* [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/XY-chart)
 * - [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
 * - [Scatter Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/scatterchart)
 * - [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
