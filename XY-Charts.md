@@ -46,9 +46,3 @@ A four pixel diameter circle has been defined instead.
 > 		chart.setTitleFont(new Font("Ariel", Font.PLAIN, 24));
 > 		chart.setTitle("Sea Lion Height versus Weight");
 
-
-
-
-
-
-asdfasdf
