@@ -14,7 +14,7 @@ Here is an example of a scatter chart. A scatter chart is just a standard XY-cha
 A four pixel diameter circle has been defined instead.
 
 
-![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar4.png)
+![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestDataXY_Scatter.png)
 
 
 
