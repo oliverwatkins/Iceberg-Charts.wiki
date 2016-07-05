@@ -13,7 +13,6 @@
 * - [Enumeration Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/EnumAxis)
 * - [Time Series Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/TimeAxis)
 * - [Logarithmic Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/LogAxis)
-
 * [**XYY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xyychart)
 
 * [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
