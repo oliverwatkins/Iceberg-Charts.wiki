@@ -1,6 +1,6 @@
 Bar charts can also hold multiple series.
 
-We can define a list of **DataPointBar **objects and add them to an **ArrayList**.
+We can define a list of **DataPointBar** objects and add them to an **ArrayList**.
 
 We can then add these values (which represent one multi-bar datapoint) to something called a DataPointMultiBar. In the constructor we can say if we want the data side-by-side or stacked :
 
