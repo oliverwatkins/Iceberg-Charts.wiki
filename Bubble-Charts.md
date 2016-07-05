@@ -43,6 +43,8 @@ SNIP!!!
 
 ```
 
+### Many series..
+
 Of course bubble series can be treated as any other XY data series. The following example uses two bubble series :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestDataBubble_2_series.PNG)
