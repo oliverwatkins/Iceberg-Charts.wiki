@@ -5,7 +5,7 @@
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
-* - [Bar Charts Stacked](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
+* -[Bar Charts Stacked](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
 
 
 * [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Stacked-Charts)
