@@ -4,7 +4,7 @@
 * [**Bubble Chart**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
-* [**Bar Charts - Stacked/Side By Side**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
+* [**Bar Charts - Stacked/Side By Side**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts-Side-By-Side)
 * [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Stacked-Charts)
 * [**Boxplot Chart**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
 
