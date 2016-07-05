@@ -13,6 +13,13 @@ Here is an example of a scatter chart. A scatter chart is just a standard XY-cha
 
 A four pixel diameter circle has been defined instead.
 
+
+![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/bar4.png)
+
+
+
+
+
 > 		ArrayList<XYDataSeries> xySeriesList = new ArrayList<XYDataSeries>();
 
 > 		ArrayList<DataPoint> values = new ArrayList<DataPoint>();
