@@ -1,8 +1,6 @@
 Bubble Charts are a type of XY-Chart with an added dimension, namely the datapoints size or radius of the bubble.
 
 
-
-
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestDataBubble_1_guns.PNG)
 
 
@@ -45,7 +43,7 @@ SNIP!!!
 
 ```
 
-
+Of course bubble series can be treated as any other XY data series. The following example uses two bubble series :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/showcase/screenshots/TestDataBubble_2_series.PNG)
 
