@@ -8,6 +8,8 @@
 * [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Stacked-Charts)
 * [**Boxplot Chart**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
 
+Axis
+
 * [**Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Axis)
 * - [Numerical Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/NumericalAxis)
 * - [Enumeration Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/EnumAxis)
