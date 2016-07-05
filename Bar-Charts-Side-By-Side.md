@@ -11,7 +11,8 @@ DataPointMultiBar mb1 = new DataPointMultiBar(values, "2007", MultiBarMode.SIDE_
 Once we have a number of these elements we can add them to an array or list and then pass them into an XYDataSeries. The XYDataSeries also needs to a define a UIPoint for this special data type, namely, a UIPointMultiBarSideBySide. The 70 represents the percentage between points where the bars fill up to :
 
 ```
-XYDataSeries series = new XYDataSeries(multiBarList, new UIPointMultiBarSideBySide(70), null, "1994");
+XYDataSeries series = new XYDataSeries(multiBarList, 
+      new UIPointMultiBarSideBySide(70), null, "1994");
 ```
 
 
