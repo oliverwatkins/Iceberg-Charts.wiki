@@ -1,17 +1,16 @@
 
-* [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
+[**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
 
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
+
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
-* [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
-
-* [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Stacked-Charts)
-
-
 * [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
 * [Scatter Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/scatterchart)
 * [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
-* [Bubble Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
+* [**Bubble Chart**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
+* [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
+
+* [**Stacked Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Stacked-Charts)
 * [Boxplot Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/boxplot)
 
 
