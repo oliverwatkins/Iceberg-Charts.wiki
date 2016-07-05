@@ -7,7 +7,11 @@ We saw in the 'Getting Started..' section how to quickly and easily create an XY
 
 ## Scatter Chart
 
-Here is an example of a scatter chart. A scatter chart is just a standard XY-chart that does not have a line defined in its XYDataSeries. Notice below that there is a null set for the line in the following XYDataSeries
+Here is an example of a scatter chart. A scatter chart is just a standard XY-chart that does not have a line defined in its XYDataSeries. Notice below that there is a null set for the line in the following XYDataSeries.
+
+> 		XYDataSeries series = new XYDataSeries(new UIPointCircle(Color.RED, 4), null, "1994");
+
+A four pixel diameter circle has been defined instead.
 
 > 		ArrayList<XYDataSeries> xySeriesList = new ArrayList<XYDataSeries>();
 
