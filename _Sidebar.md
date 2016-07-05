@@ -1,5 +1,7 @@
 * [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
 
+XY Charts
+
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/XY-charts)
 * [**Bubble Chart**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bubble-Charts)
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
