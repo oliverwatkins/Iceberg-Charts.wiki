@@ -12,11 +12,10 @@ XY Charts
 
 Axis
 
-* [**Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Axis)
-* - [Numerical Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/NumericalAxis)
-* - [Enumeration Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/EnumAxis)
-* - [Time Series Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/TimeAxis)
-* - [Logarithmic Axis](https://github.com/oliverwatkins/Iceberg-Charts/wiki/LogAxis)
+* [**Numerical Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Numerical-Axis)
+* [**Enumeration Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Enumeration-Axis)
+* [**Time Series Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Time-Axis)
+* [**Logarithmic Axis**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Logarithmic-Axis)
 * [**XYY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xyychart)
 
 * [**Pie Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/PieCharts)
