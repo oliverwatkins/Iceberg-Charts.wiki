@@ -1,4 +1,4 @@
-* [** Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
+* [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
 
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
 * - [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
