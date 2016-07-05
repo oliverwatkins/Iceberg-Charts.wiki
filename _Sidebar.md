@@ -4,9 +4,13 @@
 * [**Bar Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Bar-Charts)
 
 * [**XY Charts**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/xychart)
+
 [Line Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/linechart)
+
 [Scatter Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/scatterchart)
+
 [Combination Chart](https://github.com/oliverwatkins/Iceberg-Charts/wiki/combichart)
+
 * [**Bubble Chart**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/bubblechart)
 * [**Grid Lines and Fills**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
 
