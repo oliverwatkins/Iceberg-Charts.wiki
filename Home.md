@@ -68,7 +68,7 @@ If you run this code then you should see something like this :
 
 ![](https://github.com/oliverwatkins/Iceberg-Charts/blob/master/src/main/resources/screenshots/intro2.PNG)
 
-In an XY Chart data series differ from each other usually by color and/or line style. Iceberg Charts chooses a style for you. Of course everything in Iceberg charts is configurable, including the data series styles, but one of Iceberg Charts principles is 'ease of use' and a number of simple constructors are exposed where Iceberg Charts does most of the work for you.
+In an **XY Chart**, data series differ from each other usually by color and/or line style. Iceberg Charts chooses a style for you. Of course everything in Iceberg charts is configurable, including the data series styles, but one of Iceberg Charts principles is 'ease of use' and a number of simple constructors are exposed where Iceberg Charts does most of the work for you.
 
 
 [Next..](https://github.com/oliverwatkins/Iceberg-Charts/wiki/Grid-Lines-and-Grid-Fills)
