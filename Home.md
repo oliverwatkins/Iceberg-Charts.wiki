@@ -1,7 +1,6 @@
 # Getting Started..
 
-Here is the most basic way of creating a chart with Iceberg Charts. Although more complex constructors are usually used to customize a chart, some basic constructors can help you get started very quickly.
-
+Here is a simple Iceberg Charts example. 
 
 > 		ArrayList<DataPoint> values = new ArrayList<DataPoint>();
 > 		values.add(new DataPoint(5, 96));
