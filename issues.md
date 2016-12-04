@@ -1,5 +1,3 @@
-Issues
-
 
 
 * ArrayIndex out of bounds when only one data point showing.
