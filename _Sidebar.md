@@ -1,5 +1,5 @@
 * [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
-* [**Issues**] (https://github.com/oliverwatkins/Iceberg-Charts/wiki/XY-charts)
+* [**Issues**] (https://github.com/oliverwatkins/Iceberg-Charts/wiki/issues)
 
 XY Charts
 
