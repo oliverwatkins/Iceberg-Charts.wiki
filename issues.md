@@ -7,5 +7,6 @@
 > 	at java.util.ArrayList.get(Unknown Source)
 > 	at com.bluewalrus.chart.d
 
-* Rounding Error 
+* Rounding Error - FIXED!
 
+There is no rounding happening on axis. ie. 1.019999999999 
