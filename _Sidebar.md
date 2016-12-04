@@ -1,4 +1,5 @@
 * [**Getting Started..**](https://github.com/oliverwatkins/Iceberg-Charts/wiki/home)
+* [**Issues**] (https://github.com/oliverwatkins/Iceberg-Charts/wiki/XY-charts)
 
 XY Charts
 
@@ -23,7 +24,5 @@ Axis
 * - [Multi Level Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/MultiLevelPieCharts)
 * - [Indicator Pie Charts](https://github.com/oliverwatkins/Iceberg-Charts/wiki/IndicatorPieCharts)
 
-
-* [**Issues**] Issues
 
 
